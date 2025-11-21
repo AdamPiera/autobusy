@@ -1,0 +1,93 @@
+.direction {
+  position: relative;
+  font-size: .65rem;
+  color: white;
+  top: -148px;
+  left: calc(50% + 38px);
+  transform: translate(-50%);
+  white-space: nowrap;
+  font-weight: 400;
+  width: 200px;
+  text-align: center;
+  width: fit-content;
+  max-width: 160px;
+  padding-inline: 5px;
+  background: #172A62;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 3px;
+}
+
+.line {
+  position: relative;
+  font-size: 1rem;
+  color: white;
+  font-weight: 600;
+  top: -105px;
+  left: 46px;
+  width: 50px;
+  text-align: right;
+  padding-inline: 7px;
+}
+
+.delay {
+  position: relative;
+  font-size: .72rem;
+  color: white;
+  font-weight: 500;
+  top: -65px;
+  left: 10px;
+  width: 86px;
+  text-align: right;
+  padding-inline: 7px;
+}
+
+.tag {
+  transform: translate(10px, -22px);
+  opacity: 90%;
+}
+
+.marker {
+  width: 86px;
+  transform: translate(10px, -22px);
+  border-radius: 4px;
+}
+
+.tram path {
+  fill: #853527;
+}
+
+.tramDBG {
+  background: #853527;
+}
+
+.icon {
+  position: absolute;
+  top: -17px;
+  left: 13px;
+  height: 18px;
+}
+
+.icon path {
+  fill: #fff;
+}
+
+.arrow {
+  position: absolute;
+  top: -1px;
+  left: 15px;
+  width: 18px;
+}
+
+.late path {
+  fill: #0f0;
+}
+
+.id {
+  position: absolute;
+  top: -17px;
+  color: #fff;
+  font-size: .47rem;
+  font-weight: 400;
+  left: 38px;
+}

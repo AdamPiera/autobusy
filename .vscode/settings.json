@@ -1,0 +1,6 @@
+{
+  "git.blame.statusBarItem.enabled": true,
+  "githubIssues.issueCompletions.enabled": true,
+  "git.requireGitUserConfig": true,
+  "git.enabled": false
+}
